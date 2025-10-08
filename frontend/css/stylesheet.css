@@ -1,0 +1,44 @@
+   .text-pink {
+            color: #e91e63 !important; /* Color rosa oscuro para títulos */
+        }
+        
+        /* Reducir el padding y los márgenes de las filas */
+        .row-striped {
+            padding: 10px 10px; /* Reducir padding */
+            margin-bottom: 5px; /* Reducir margen inferior */
+            border-radius: 5px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        /* Estilos de fondo y borde para filas impares */
+        .row-striped:nth-of-type(odd) {
+            background-color: #fce4ec; /* Rosa muy claro */
+            border-left: 4px #e91e63 solid; /* Borde más delgado y color más oscuro */
+        }
+
+        /* Estilos de fondo y borde para filas pares */
+        .row-striped:nth-of-type(even) {
+            background-color: #ffffff;
+            border-left: 4px #f8bbd0 solid; /* Borde más delgado y color más claro */
+        }
+
+        /* Efecto hover */
+        .row-striped:hover {
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra más sutil */
+            transform: translateY(-1px); /* Movimiento más sutil */
+        }
+
+        /* Reducir el tamaño de los elementos de fecha y mes */
+        .row-striped .col-3 h5 span {
+            font-size: 1.5rem; /* Ajuste para el día (ej. 23) */
+        }
+        .row-striped .col-3 small {
+            font-size: 0.7rem; /* Ajuste para el mes (OCT) */
+        }
+
+        /* Ocultar la descripción del evento en pantallas pequeñas para ahorrar espacio */
+        @media (max-width: 768px) {
+            .event-description {
+                display: none;
+            }
+        }
